@@ -1,0 +1,43 @@
+# Phishing Website Detection Using Machine Learning
+
+## Abstract
+This project detects phishing websites using machine learning algorithms by analyzing URL and website features.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-Learn
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Algorithms Used
+- Decision Tree
+- SVM
+- Gradient Boosting
+- Random Forest
+
+##dataset 
+link- https://www.kaggle.com/datasets/eswarchandt/phishing-website-detector
+
+## Results
+
+| Algorithm | Accuracy |
+|------------|----------|
+| Decision Tree | 91% |
+| SVM | 92% |
+| Gradient Boosting | 92% |
+| Random Forest | 93.38% |
+
+## Applications
+- Cybersecurity Systems
+- Banking Applications
+- Web Browsers
+- E-Commerce Platforms
+
+## Future Enhancements
+- Real-time URL Scanning
+- Browser Extension
+- Cloud Deployment
+- Mobile Application
