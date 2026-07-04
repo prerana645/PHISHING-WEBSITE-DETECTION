@@ -36,6 +36,13 @@ link- https://www.kaggle.com/datasets/eswarchandt/phishing-website-detector
 - Web Browsers
 - E-Commerce Platforms
 
+## run this project 
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ;(&"FLODER NAME venv\Scripts\Activate.ps1")
+example-
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& "c:\Users\PRERANA\OneDrive\Desktop\PHISHING-WEBSITE-DETECTION-main\PHISHING WEBSITE DETECTION PROJECT\Phising_Website_Detection-main\venv\Scripts\Activate.ps1")
+then it will connect to venv 
+python app.py      
+
 ## Future Enhancements
 - Real-time URL Scanning
 - Browser Extension
